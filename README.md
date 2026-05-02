@@ -4,6 +4,10 @@ Ce projet constitue une étude approfondie sur la mise en œuvre technique de la
 
 
 
+
+https://github.com/user-attachments/assets/2cb14e81-e9e0-4fff-938e-620722094433
+
+
 ## 📝 Présentation du Laboratoire
 
 L'objectif principal de ce lab est de concevoir un système capable de capturer les flux de coordonnées géographiques (Latitude et Longitude) d'un terminal mobile et de les persister de manière asynchrone dans une base de données relationnelle centralisée.
