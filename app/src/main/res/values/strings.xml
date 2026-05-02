@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SmartphoneLocalis-TP11</string>
+    <string name="provider_enabled">Provider %s is enabled</string>
+    <string name="provider_disabled">Provider %s is disabled</string>
+    <string name="provider_new_status">Provider %1$s has a new status: %2$s</string>
+    <string name="new_location">New position: Latitude = %1$s, Longitude = %2$s, Altitude = %3$s, accuracy = %4$s meters</string>
+</resources>
