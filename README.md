@@ -4,7 +4,10 @@ Ce projet constitue une étude approfondie sur la mise en œuvre technique de la
 
 
 
+## 🎬Vidéo de démonstration
 
+Vous pouvez visualiser le test de l'application ici :
+---
 https://github.com/user-attachments/assets/2cb14e81-e9e0-4fff-938e-620722094433
 
 
